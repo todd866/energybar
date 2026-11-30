@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+    <radialGradient id="ebGlow" cx="50%" cy="46%" r="56%">
+      <stop offset="0%" stop-color="#FF9F0A" stop-opacity="0.34"/>
+      <stop offset="58%" stop-color="#30D158" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0D1714" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#ebGlow)"/>
+  <!-- Recessed dark gauge track -->
+  <circle cx="512" cy="512" r="292" fill="none" stroke="#060D0A" stroke-opacity="0.72" stroke-width="92"/>
+  <circle cx="512" cy="512" r="292" fill="none" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="86"/>
+  <line x1="886.0" y1="512.0" x2="926.0" y2="512.0" stroke="#FDE68A" stroke-opacity="0.28" stroke-width="15" stroke-linecap="round"/>
+  <line x1="835.9" y1="699.0" x2="870.5" y2="719.0" stroke="#FDE68A" stroke-opacity="0.14" stroke-width="9" stroke-linecap="round"/>
+  <line x1="699.0" y1="835.9" x2="719.0" y2="870.5" stroke="#FDE68A" stroke-opacity="0.14" stroke-width="9" stroke-linecap="round"/>
+  <line x1="512.0" y1="886.0" x2="512.0" y2="926.0" stroke="#FDE68A" stroke-opacity="0.28" stroke-width="15" stroke-linecap="round"/>
+  <line x1="325.0" y1="835.9" x2="305.0" y2="870.5" stroke="#FDE68A" stroke-opacity="0.14" stroke-width="9" stroke-linecap="round"/>
+  <line x1="188.1" y1="699.0" x2="153.5" y2="719.0" stroke="#FDE68A" stroke-opacity="0.14" stroke-width="9" stroke-linecap="round"/>
+  <line x1="138.0" y1="512.0" x2="98.0" y2="512.0" stroke="#FDE68A" stroke-opacity="0.28" stroke-width="15" stroke-linecap="round"/>
+  <line x1="188.1" y1="325.0" x2="153.5" y2="305.0" stroke="#FDE68A" stroke-opacity="0.14" stroke-width="9" stroke-linecap="round"/>
+  <line x1="325.0" y1="188.1" x2="305.0" y2="153.5" stroke="#FDE68A" stroke-opacity="0.14" stroke-width="9" stroke-linecap="round"/>
+  <line x1="512.0" y1="138.0" x2="512.0" y2="98.0" stroke="#FDE68A" stroke-opacity="0.28" stroke-width="15" stroke-linecap="round"/>
+  <line x1="699.0" y1="188.1" x2="719.0" y2="153.5" stroke="#FDE68A" stroke-opacity="0.14" stroke-width="9" stroke-linecap="round"/>
+  <line x1="835.9" y1="325.0" x2="870.5" y2="305.0" stroke="#FDE68A" stroke-opacity="0.14" stroke-width="9" stroke-linecap="round"/>
+</svg>

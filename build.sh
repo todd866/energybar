@@ -34,6 +34,19 @@ mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
     -framework ServiceManagement \
     -o "$APP/Contents/MacOS/Energybar"
 install -m 0644 Info.plist "$APP/Contents/Info.plist"
+install -m 0644 Resources/Energybar.icns "$APP/Contents/Resources/Energybar.icns"
+if [[ -d Resources/AppIcon.icon ]] && xcrun --find actool >/dev/null 2>&1; then
+    ICON_OUT="${STAGING_DIR:A}/icon-out"
+    mkdir -p "$ICON_OUT"
+    xcrun actool "${PWD}/Resources/AppIcon.icon" \
+        --compile "$ICON_OUT" \
+        --output-format human-readable-text --errors \
+        --app-icon AppIcon --include-all-app-icons \
+        --enable-on-demand-resources NO --development-region en \
+        --target-device mac --minimum-deployment-target 13.0 --platform macosx \
+        --output-partial-info-plist "$ICON_OUT/partial.plist" >/dev/null
+    install -m 0644 "$ICON_OUT/Assets.car" "$APP/Contents/Resources/Assets.car"
+fi
 
 # Finder/iCloud metadata can be inherited in a Documents checkout. Strip only
 # the freshly generated bundle before signing, never the source or installed app.

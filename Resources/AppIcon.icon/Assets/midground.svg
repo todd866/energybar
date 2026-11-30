@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+    <linearGradient id="ebSolar" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F97316"/>
+      <stop offset="50%" stop-color="#FF9F0A"/>
+      <stop offset="100%" stop-color="#FFD60A"/>
+    </linearGradient>
+    <linearGradient id="ebExport" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4ADE80"/>
+      <stop offset="100%" stop-color="#22C55E"/>
+    </linearGradient>
+  </defs>
+  <!-- Radiant Solar PV generation arc (orange/gold) -->
+  <path d="M 302.0 714.8 A 292 292 0 0 1 621.4 241.3" fill="none" stroke="url(#ebSolar)" stroke-width="84" stroke-linecap="round"/>
+  <!-- Surplus export arc (green) -->
+  <path d="M 729.0 316.6 A 292 292 0 0 1 722.0 714.8" fill="none" stroke="url(#ebExport)" stroke-width="84" stroke-linecap="round"/>
+</svg>

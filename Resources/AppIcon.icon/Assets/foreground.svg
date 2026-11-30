@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+    <linearGradient id="ebBolt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="68%" stop-color="#FFF5D6"/>
+      <stop offset="100%" stop-color="#FCD34D"/>
+    </linearGradient>
+  </defs>
+  <!-- Bold sculpted power lightning bolt -->
+  <path d="M 556 268 L 372 524 C 364 535, 372 550, 386 550 L 494 550 L 458 746 C 455 762, 476 771, 486 757 L 660 500 C 668 489, 660 474, 646 474 L 542 474 L 582 280 C 585 264, 565 255, 556 268 Z" fill="url(#ebBolt)"/>
+</svg>
